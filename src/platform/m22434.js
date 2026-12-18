@@ -2089,8 +2089,6 @@ export default function () {
                 bottom: 12,
                 wash: !0,
                 children: [
-                  (0, n.jsx)(B, { size: 3, track: 0.5, color: x, delay: 0.1, children: 'Our Moments' }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.2 }),
                   (0, n.jsx)(PF, { src: p.couple, alt: 'Cartoon illustration of SaiVardhan and Sushma walking hand in hand', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 42%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
                   (0, n.jsx)(PF, { src: p.kids, alt: 'Cartoon illustration of young SaiVardhan and Sushma in traditional wear', kind: 'round', w: 34, ratio: 1.1, rot: 2.4, delay: 1.5, pos: '50% 38%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
                   (0, n.jsx)(X, { size: 8, delay: 2.4, style: { marginTop: w(3) }, children: 'Made for each other' }),
