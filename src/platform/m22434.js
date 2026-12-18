@@ -29,11 +29,11 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
   f = '2026-12-30T19:30:00+05:30',
   m = Date.parse(f),
   g = {
-    title: 'Wedding — Nomula Narsi Reddy & Gangavarapu Sushma',
+    title: 'Wedding — Nomula SaiVardhan & Gangavarapu Sushma',
     start: new Date(f),
     end: new Date('2026-12-30T23:00:00+05:30'),
     location: 'Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055',
-    details: 'The wedding of Nomula Narsi Reddy & Gangavarapu Sushma on Wednesday, 30 December 2026 at 7:30 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
+    details: 'The wedding of Nomula SaiVardhan & Gangavarapu Sushma on Wednesday, 30 December 2026 at 7:30 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
     uid: `${d}-main@velora-invitations.vercel.app`,
   },
   u = '#4a3a2e',
@@ -887,7 +887,7 @@ function ai({ onBegin: a, onDone: e }) {
                     letterSpacing: '.04em',
                   },
                   children: [
-                    'N',
+                    'S',
                     (0, n.jsx)('span', {
                       style: {
                         fontStyle: 'italic',
@@ -1454,7 +1454,7 @@ function ad() {
       if (null === t) return void p('Please let us know if you can attend.')
       ;(p(''), c('sending'))
       try {
-        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Nomula Narsi Reddy & Gangavarapu Sushma's wedding`
+        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Nomula SaiVardhan & Gangavarapu Sushma's wedding`
         ;(window.open(`https://wa.me/${RSVP_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'), c('done'))
       } catch {
         ;(p('Network error — please check your connection and try again.'), c('idle'))
@@ -1845,7 +1845,7 @@ function af({ delay: a }) {
           letterSpacing: '.04em',
         },
         children: [
-          'N',
+          'S',
           (0, n.jsx)('span', {
             style: { fontStyle: 'italic', fontSize: '.55em', color: b, margin: '0 .22em' },
             children: '&',
@@ -1977,7 +1977,7 @@ export default function () {
       className: 'aa-root',
       children: [
         (0, n.jsx)('style', { children: L }),
-        (0, n.jsx)(l.default, { slug: 'narsi-sushma' }),
+        (0, n.jsx)(l.default, { slug: 'saivardhan-sushma' }),
         !a && (0, n.jsx)(ai, { onBegin: r, onDone: d }),
         (0, n.jsx)(_, {}),
         (0, n.jsxs)('main', {
@@ -2001,7 +2001,7 @@ export default function () {
                     children: 'Together with their family',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Nomula Narsi Reddy', size: 5.0, track: 0.1, delay: 2.5 }),
+                  (0, n.jsx)(H, { text: 'Nomula SaiVardhan', size: 5.0, track: 0.1, delay: 2.5 }),
                   (0, n.jsx)(X, { size: 9, delay: 3.2, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
                   (0, n.jsx)(H, { text: 'Gangavarapu Sushma', size: 5.0, track: 0.1, delay: 3.6 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
@@ -2021,7 +2021,7 @@ export default function () {
                     style: { marginTop: w(0.8) },
                     children: 'Wedding',
                   }),
-                  (0, n.jsx)(PF, { src: p.formal, alt: 'Cartoon illustration of Nomula Narsi Reddy and Gangavarapu Sushma', kind: 'oval', w: 32, ratio: 1.25, rot: 0, delay: 4.6, pos: '50% 35%', style: { marginTop: w(5) } }),
+                  (0, n.jsx)(PF, { src: p.formal, alt: 'Cartoon illustration of Nomula SaiVardhan and Gangavarapu Sushma', kind: 'oval', w: 32, ratio: 1.25, rot: 0, delay: 4.6, pos: '50% 35%', style: { marginTop: w(5) } }),
                 ],
               }),
             }),
@@ -2055,7 +2055,7 @@ export default function () {
                               style: { ...$(0.5), marginTop: w(2.6) },
                               children: (0, n.jsx)(c.AddToCalendar, {
                                 event: g,
-                                fileName: 'narsi-sushma-wedding',
+                                fileName: 'saivardhan-sushma-wedding',
                                 accent: x,
                                 color: x,
                                 bg: 'rgba(250,244,235,.7)',
@@ -2091,8 +2091,8 @@ export default function () {
                 children: [
                   (0, n.jsx)(B, { size: 3, track: 0.5, color: x, delay: 0.1, children: 'Our Moments' }),
                   (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.2 }),
-                  (0, n.jsx)(PF, { src: p.couple, alt: 'Cartoon illustration of Narsi and Sushma walking hand in hand', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 42%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
-                  (0, n.jsx)(PF, { src: p.kids, alt: 'Cartoon illustration of young Narsi and Sushma in traditional wear', kind: 'round', w: 34, ratio: 1.1, rot: 2.4, delay: 1.5, pos: '50% 38%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
+                  (0, n.jsx)(PF, { src: p.couple, alt: 'Cartoon illustration of SaiVardhan and Sushma walking hand in hand', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 42%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
+                  (0, n.jsx)(PF, { src: p.kids, alt: 'Cartoon illustration of young SaiVardhan and Sushma in traditional wear', kind: 'round', w: 34, ratio: 1.1, rot: 2.4, delay: 1.5, pos: '50% 38%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
                   (0, n.jsx)(X, { size: 8, delay: 2.4, style: { marginTop: w(3) }, children: 'Made for each other' }),
                 ],
               }),
@@ -2110,7 +2110,7 @@ export default function () {
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Groom’s Parents', 'Nomula SaiVardhan Reddy', 'Nomula Sumathi', 1.9],
+                    ['Groom’s Parents', 'Nomula Narsi Reddy', 'Nomula Sumathi', 1.9],
                     ['Bride’s Parents', 'Gangavarapu Narahari Babu', 'Gangavarapu Ramani', 3.6],
                   ].map(([a, e, t, i], r) =>
                     (0, n.jsxs)(
@@ -2212,7 +2212,7 @@ export default function () {
                 top: 13,
                 bottom: 10,
                 children: [
-                  (0, n.jsx)(PF, { src: p.steps, alt: 'Cartoon illustration of Narsi and Sushma sitting on verandah steps', kind: 'arch', w: 30, ratio: 1.15, rot: 0, delay: 0.2, pos: '50% 42%', style: { marginBottom: w(3) } }),
+                  (0, n.jsx)(PF, { src: p.steps, alt: 'Cartoon illustration of SaiVardhan and Sushma sitting on verandah steps', kind: 'arch', w: 30, ratio: 1.15, rot: 0, delay: 0.2, pos: '50% 42%', style: { marginBottom: w(3) } }),
                   (0, n.jsx)(af, { delay: 0.8 }),
                   (0, n.jsxs)(O, {
                     size: 4.5,
@@ -2226,7 +2226,7 @@ export default function () {
                     ],
                   }),
                   (0, n.jsx)(G, { w: 14, delay: 1.9, gap: 3 }),
-                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'Narsi & Sushma' }),
+                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'SaiVardhan & Sushma' }),
                   (0, n.jsx)(B, {
                     size: 2.6,
                     track: 0.46,
