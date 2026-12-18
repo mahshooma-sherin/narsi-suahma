@@ -13,31 +13,27 @@ var n = __m43476,
   l = __m59255,
   c = __m69872
 let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
-  h = '/images/lakshmi-vishnu',
+  h = '/images/narsi-sushma',
   p = {
     envelope: `${h}/envelope.webp`,
     reveal: `${h}/reveal.webp`,
-    couple: `${h}/couple.webp`,
+    couple: `${h}/couple.jpg`,
     qrVenue: `${h}/qr-venue.png`,
-    formal: `${h}/formal.webp`,
-    pottery1: `${h}/pottery1.webp`,
-    pottery2: `${h}/pottery2.webp`,
-    steps: `${h}/steps.webp`,
-    qrReception: `${h}/qr-reception.png`,
-    kids: `${h}/kids.webp`,
+    formal: `${h}/formal.jpg`,
+    steps: `${h}/steps.jpg`,
+    kids: `${h}/kids.jpg`,
     foil: `${h}/foil.webp`,
     floral: `${h}/floral.webp`,
     backwater: `${h}/backwater.webp`,
-    landscape: `${h}/landscape.webp`,
   },
-  f = '2027-12-05T08:15:00+05:30',
+  f = '2026-12-30T19:30:00+05:30',
   m = Date.parse(f),
   g = {
-    title: 'Wedding — Dr. Vishnu & Dr. Lakshmi',
+    title: 'Wedding — Nomula Narsi Reddy & Gangavarapu Sushma',
     start: new Date(f),
-    end: new Date('2027-12-05T12:00:00+05:30'),
-    location: 'Sreevalsam Auditorium, Edappally, Kochi, Kerala',
-    details: 'The wedding of Dr. Vishnu & Dr. Lakshmi. Reception on 6 December 2027 at Annapoorani Kalyana Mahal, Thanjavur.',
+    end: new Date('2026-12-30T23:00:00+05:30'),
+    location: 'Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055',
+    details: 'The wedding of Nomula Narsi Reddy & Gangavarapu Sushma on Wednesday, 30 December 2026 at 7:30 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
     uid: `${d}-main@velora-invitations.vercel.app`,
   },
   u = '#4a3a2e',
@@ -891,7 +887,7 @@ function ai({ onBegin: a, onDone: e }) {
                     letterSpacing: '.04em',
                   },
                   children: [
-                    'V',
+                    'N',
                     (0, n.jsx)('span', {
                       style: {
                         fontStyle: 'italic',
@@ -902,7 +898,7 @@ function ai({ onBegin: a, onDone: e }) {
                       },
                       children: '&',
                     }),
-                    'L',
+                    'S',
                   ],
                 }),
                 (0, n.jsx)('div', {
@@ -913,7 +909,7 @@ function ai({ onBegin: a, onDone: e }) {
                 (0, n.jsx)('p', {
                   className: 'aa-cin',
                   style: { ...$(1.55), ...d(2.9, 0.34, y) },
-                  children: '5 December 2027',
+                  children: '30 December 2026',
                 }),
                 (0, n.jsx)('div', {
                   className: 'aa-tap',
@@ -1234,7 +1230,7 @@ function as({ onReveal: a }) {
     role: 'button',
     tabIndex: 0,
     'aria-label': o
-      ? 'Sunday, 5 December 2027 at 8:15 AM'
+      ? 'Wednesday, 30 December 2026 at 7:30 PM'
       : 'Scratch the gold to reveal the date — or press Enter',
     onKeyDown: (a) => {
       o || ('Enter' !== a.key && ' ' !== a.key) || (a.preventDefault(), m())
@@ -1254,11 +1250,11 @@ function as({ onReveal: a }) {
               lineHeight: 0.95,
               margin: `${w(0.4)} 0 ${w(0.2)}`,
             },
-            children: '05',
+            children: '30',
           }),
-          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: '2027' }),
+          (0, n.jsx)('p', { style: S(3.7, 0.5, u), children: '2026' }),
           (0, n.jsx)(G, { w: 11, gap: 1.8, animate: !1 }),
-          (0, n.jsx)('p', { style: S(3, 0.42, y), children: 'Sunday' }),
+          (0, n.jsx)('p', { style: S(3, 0.42, y), children: 'Wednesday' }),
           (0, n.jsx)('p', {
             style: {
               fontFamily: j,
@@ -1269,7 +1265,7 @@ function as({ onReveal: a }) {
               color: u,
               margin: `${w(0.4)} 0 0`,
             },
-            children: '8:15 AM',
+            children: '7:30 PM',
           }),
         ],
       }),
@@ -1458,7 +1454,7 @@ function ad() {
       if (null === t) return void p('Please let us know if you can attend.')
       ;(p(''), c('sending'))
       try {
-        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Dr. Vishnu & Dr. Lakshmi's wedding`
+        let msg = `Hello! This is ${a.trim()}. ${t ? `I will be attending (${r} ${1 === r ? 'guest' : 'guests'}).` : 'Sorry, I will not be able to attend.'} - Nomula Narsi Reddy & Gangavarapu Sushma's wedding`
         ;(window.open(`https://wa.me/${RSVP_WHATSAPP}?text=${encodeURIComponent(msg)}`, '_blank', 'noopener'), c('done'))
       } catch {
         ;(p('Network error — please check your connection and try again.'), c('idle'))
@@ -1849,12 +1845,12 @@ function af({ delay: a }) {
           letterSpacing: '.04em',
         },
         children: [
-          'V',
+          'N',
           (0, n.jsx)('span', {
             style: { fontStyle: 'italic', fontSize: '.55em', color: b, margin: '0 .22em' },
             children: '&',
           }),
-          'L',
+          'S',
         ],
       }),
     ],
@@ -1981,7 +1977,7 @@ export default function () {
       className: 'aa-root',
       children: [
         (0, n.jsx)('style', { children: L }),
-        (0, n.jsx)(l.default, { slug: 'lakshmi-vishnu' }),
+        (0, n.jsx)(l.default, { slug: 'narsi-sushma' }),
         !a && (0, n.jsx)(ai, { onBegin: r, onDone: d }),
         (0, n.jsx)(_, {}),
         (0, n.jsxs)('main', {
@@ -2005,9 +2001,9 @@ export default function () {
                     children: 'Together with their family',
                   }),
                   (0, n.jsx)('div', { style: { height: w(3) } }),
-                  (0, n.jsx)(H, { text: 'Dr. Vishnu', size: 7.2, delay: 2.5 }),
+                  (0, n.jsx)(H, { text: 'Nomula Narsi Reddy', size: 5.0, track: 0.1, delay: 2.5 }),
                   (0, n.jsx)(X, { size: 9, delay: 3.2, style: { margin: `${w(0.2)} 0` }, children: 'and' }),
-                  (0, n.jsx)(H, { text: 'Dr. Lakshmi', size: 7.2, delay: 3.6 }),
+                  (0, n.jsx)(H, { text: 'Gangavarapu Sushma', size: 5.0, track: 0.1, delay: 3.6 }),
                   (0, n.jsx)('div', { style: { height: w(3.4) } }),
                   (0, n.jsxs)(B, {
                     size: 2.6,
@@ -2025,7 +2021,7 @@ export default function () {
                     style: { marginTop: w(0.8) },
                     children: 'Wedding',
                   }),
-                  (0, n.jsx)(PF, { src: p.formal, alt: 'Dr. Vishnu and Dr. Lakshmi', kind: 'oval', w: 32, ratio: 1.25, rot: 0, delay: 4.6, pos: '56% 50%', style: { marginTop: w(5) } }),
+                  (0, n.jsx)(PF, { src: p.formal, alt: 'Cartoon illustration of Nomula Narsi Reddy and Gangavarapu Sushma', kind: 'oval', w: 32, ratio: 1.25, rot: 0, delay: 4.6, pos: '50% 35%', style: { marginTop: w(5) } }),
                 ],
               }),
             }),
@@ -2059,7 +2055,7 @@ export default function () {
                               style: { ...$(0.5), marginTop: w(2.6) },
                               children: (0, n.jsx)(c.AddToCalendar, {
                                 event: g,
-                                fileName: 'lakshmi-vishnu-wedding',
+                                fileName: 'narsi-sushma-wedding',
                                 accent: x,
                                 color: x,
                                 bg: 'rgba(250,244,235,.7)',
@@ -2095,8 +2091,8 @@ export default function () {
                 children: [
                   (0, n.jsx)(B, { size: 3, track: 0.5, color: x, delay: 0.1, children: 'Our Moments' }),
                   (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.2 }),
-                  (0, n.jsx)(PF, { src: p.couple, alt: 'Dr. Vishnu and Dr. Lakshmi', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 38%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
-                  (0, n.jsx)(PF, { src: p.kids, alt: 'Little Vishnu and Lakshmi in traditional wear', kind: 'round', w: 34, ratio: 1.1, rot: 2.4, delay: 1.5, pos: '50% 22%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
+                  (0, n.jsx)(PF, { src: p.couple, alt: 'Cartoon illustration of Narsi and Sushma walking hand in hand', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 42%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
+                  (0, n.jsx)(PF, { src: p.kids, alt: 'Cartoon illustration of young Narsi and Sushma in traditional wear', kind: 'round', w: 34, ratio: 1.1, rot: 2.4, delay: 1.5, pos: '50% 38%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
                   (0, n.jsx)(X, { size: 8, delay: 2.4, style: { marginTop: w(3) }, children: 'Made for each other' }),
                 ],
               }),
@@ -2106,30 +2102,38 @@ export default function () {
               art: p.floral,
               label: 'With blessings and love',
               children: (0, n.jsxs)(J, {
-                top: 15,
-                bottom: 28,
+                top: 13,
+                bottom: 20,
                 wash: !0,
                 children: [
                   (0, n.jsx)(B, { size: 3, track: 0.5, delay: 0.2, children: 'With' }),
                   (0, n.jsx)(X, { size: 8.8, delay: 0.5, children: 'Blessings and Love' }),
                   (0, n.jsx)(G, { w: 16, delay: 1.6, gap: 2.8 }),
                   [
-                    ['Groom’s Parents', 'Ramalingam & Saraswathi Ramalingam', 1.9],
-                    ['Bride’s Parents', 'Suresh Menon & Asha Suresh', 3.6],
-                  ].map(([a, e, i], r) =>
+                    ['Groom’s Parents', 'Nomula SaiVardhan Reddy', 'Nomula Sumathi', 1.9],
+                    ['Bride’s Parents', 'Gangavarapu Narahari Babu', 'Gangavarapu Ramani', 3.6],
+                  ].map(([a, e, t, i], r) =>
                     (0, n.jsxs)(
                       'div',
                       {
-                        style: { marginTop: r ? w(3.4) : 0 },
+                        style: { marginTop: r ? w(3.2) : 0 },
                         children: [
                           (0, n.jsx)(B, { size: 2.5, track: 0.42, color: x, delay: i, children: a }),
                           (0, n.jsx)(H, {
                             text: e,
-                            size: 4.8,
+                            size: 4.5,
                             caps: !1,
                             track: 0,
                             delay: i + 0.3,
-                            style: { margin: `${w(0.9)} 0 ${w(0.3)}`, lineHeight: 1.3 },
+                            style: { margin: `${w(0.8)} 0 ${w(0.2)}`, lineHeight: 1.25 },
+                          }),
+                          (0, n.jsx)(H, {
+                            text: `& ${t}`,
+                            size: 4.5,
+                            caps: !1,
+                            track: 0,
+                            delay: i + 0.6,
+                            style: { margin: `0 0 ${w(0.3)}`, lineHeight: 1.25 },
                           }),
                         ],
                       },
@@ -2147,24 +2151,6 @@ export default function () {
                       'will make our day complete.',
                     ],
                   }),
-                ],
-              }),
-            }),
-            (0, n.jsx)(q, {
-              id: 'aa-together',
-              art: p.floral,
-              flip: 'x',
-              label: 'Together',
-              children: (0, n.jsxs)(J, {
-                top: 13,
-                bottom: 12,
-                wash: !0,
-                children: [
-                  (0, n.jsx)(B, { size: 3, track: 0.5, color: x, delay: 0.1, children: 'Together' }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.2 }),
-                  (0, n.jsx)(PF, { src: p.pottery1, alt: 'Dr. Vishnu and Dr. Lakshmi at the pottery wheel', kind: 'round', w: 40, ratio: 1.3, rot: -2.4, delay: 0.7, pos: '50% 40%', style: { alignSelf: 'flex-end', marginRight: w(6) } }),
-                  (0, n.jsx)(PF, { src: p.pottery2, alt: 'Dr. Vishnu and Dr. Lakshmi laughing while making pottery', kind: 'round', w: 40, ratio: 1.3, rot: 2.2, delay: 1.5, pos: '50% 40%', style: { alignSelf: 'flex-start', marginLeft: w(6), marginTop: w(-5) } }),
-                  (0, n.jsx)(X, { size: 8, delay: 2.4, style: { marginTop: w(3) }, children: 'Shaping our forever' }),
                 ],
               }),
             }),
@@ -2187,117 +2173,32 @@ export default function () {
                       children: (0, n.jsx)(V, { size: w(8) }),
                     }),
                   }),
-                  (0, n.jsx)(H, { text: 'Sreevalsam', size: 6.6, delay: 0.9, step: 0.05 }),
-                  (0, n.jsx)(H, { text: 'Auditorium', size: 6.6, delay: 1.3, step: 0.05 }),
+                  (0, n.jsx)(H, { text: 'Sathya Gouri', size: 6.4, delay: 0.9, step: 0.05 }),
+                  (0, n.jsx)(H, { text: 'Convention', size: 6.4, delay: 1.3, step: 0.05 }),
                   (0, n.jsx)(B, {
                     size: 2.7,
                     track: 0.3,
                     color: x,
                     delay: 2,
                     style: { marginTop: w(1.4) },
-                    children: 'Edappally, Ernakulam',
+                    children: 'Gajularamaram, Hyderabad',
                   }),
                   (0, n.jsx)(B, {
                     size: 2.7,
                     track: 0.3,
                     color: x,
                     delay: 2.2,
-                    children: 'Kochi · Kerala',
+                    children: 'Telangana · 500055',
                   }),
                   (0, n.jsxs)('a', {
-                    href: 'https://www.google.com/maps/search/?api=1&query=Edappally%2C+Kochi%2C+Kerala',
+                    href: 'https://www.google.com/maps/search/?api=1&query=Sathya+Gouri+Convention%2C+Gajularamaram%2C+Hyderabad%2C+Telangana+500055',
                     target: '_blank',
                     rel: 'noopener noreferrer',
                     className: 'aa-pill aa-r',
                     style: { ...$(2.4), marginTop: w(4.6) },
                     children: [(0, n.jsx)(V, { size: w(3.6) }), 'View on map'],
                   }),
-                  (0, n.jsx)(QR, { src: p.qrVenue, alt: 'QR code for Sreevalsam Auditorium directions', delay: 3, style: { marginTop: w(4) } }),
-                ],
-              }),
-            }),
-            (0, n.jsx)(q, {
-              id: 'aa-reception',
-              art: p.landscape,
-              overlays: (0, n.jsx)(ae, {}),
-              label: 'The reception',
-              children: (0, n.jsxs)(J, {
-                top: 12,
-                bottom: 30,
-                wash: !0,
-                children: [
-                  (0, n.jsx)(B, {
-                    size: 2.6,
-                    track: 0.3,
-                    color: y,
-                    delay: 0.1,
-                    children: 'The wedding reception will be held at',
-                  }),
-                  (0, n.jsx)('div', { style: { height: w(2.2) } }),
-                  (0, n.jsx)(H, { text: 'Annapoorani', size: 6.4, delay: 0.4, step: 0.05 }),
-                  (0, n.jsx)(H, { text: 'Kalyana Mahal', size: 6.4, delay: 0.9, step: 0.05 }),
-                  (0, n.jsx)(B, {
-                    size: 2.9,
-                    track: 0.42,
-                    color: x,
-                    delay: 1.4,
-                    style: { marginTop: w(1.4) },
-                    children: 'Thanjavur, Tamil Nadu',
-                  }),
-                  (0, n.jsxs)(O, {
-                    size: 4.8,
-                    delay: 1.7,
-                    color: u,
-                    style: { marginTop: w(1.8) },
-                    children: [
-                      'on Monday, December 6',
-                      (0, n.jsx)('span', {
-                        style: { fontSize: '.62em', verticalAlign: '.5em' },
-                        children: 'th',
-                      }),
-                      ', 2027',
-                      (0, n.jsx)('br', {}),
-                      'from 5:30 PM onwards',
-                    ],
-                  }),
-                  (0, n.jsxs)('a', {
-                    href: 'https://www.google.com/maps/search/?api=1&query=Thanjavur%2C+Tamil+Nadu',
-                    target: '_blank',
-                    rel: 'noopener noreferrer',
-                    className: 'aa-pill aa-r',
-                    style: { ...$(2.2), marginTop: w(3.4) },
-                    children: [(0, n.jsx)(V, { size: w(3.6) }), 'View on map'],
-                  }),
-                  (0, n.jsx)(QR, { src: p.qrReception, alt: 'QR code for Annapoorani Kalyana Mahal directions', delay: 2.8, style: { marginTop: w(3.4) } }),
-                ],
-              }),
-            }),
-            (0, n.jsx)(q, {
-              id: 'aa-rsvp',
-              art: p.floral,
-              flip: 'x',
-              label: 'RSVP',
-              children: (0, n.jsxs)(J, {
-                top: 19.5,
-                bottom: 12,
-                wash: !0,
-                start: !0,
-                children: [
-                  (0, n.jsx)(B, { size: 3, track: 0.5, delay: 0.1, children: 'Kindly' }),
-                  (0, n.jsx)(H, { text: 'RSVP', size: 12, weight: 300, track: 0.34, delay: 0.3, step: 0.1 }),
-                  (0, n.jsx)(G, { w: 14, delay: 0.9, gap: 2.4 }),
-                  (0, n.jsxs)(O, {
-                    size: 4.2,
-                    delay: 1.2,
-                    color: u,
-                    children: [
-                      'We’d be delighted to have you',
-                      (0, n.jsx)('br', {}),
-                      'with us on this special day.',
-                    ],
-                  }),
-                  (0, n.jsx)('div', { style: { height: w(4) } }),
-                  (0, n.jsx)(ad, {}),
+                  (0, n.jsx)(QR, { src: p.qrVenue, alt: 'QR code for Sathya Gouri Convention directions', delay: 3, style: { marginTop: w(4) } }),
                 ],
               }),
             }),
@@ -2311,7 +2212,7 @@ export default function () {
                 top: 13,
                 bottom: 10,
                 children: [
-                  (0, n.jsx)(PF, { src: p.steps, alt: 'Dr. Vishnu and Dr. Lakshmi on the steps', kind: 'arch', w: 30, ratio: 1.15, rot: 0, delay: 0.2, pos: '50% 55%', style: { marginBottom: w(3) } }),
+                  (0, n.jsx)(PF, { src: p.steps, alt: 'Cartoon illustration of Narsi and Sushma sitting on verandah steps', kind: 'arch', w: 30, ratio: 1.15, rot: 0, delay: 0.2, pos: '50% 42%', style: { marginBottom: w(3) } }),
                   (0, n.jsx)(af, { delay: 0.8 }),
                   (0, n.jsxs)(O, {
                     size: 4.5,
@@ -2325,14 +2226,14 @@ export default function () {
                     ],
                   }),
                   (0, n.jsx)(G, { w: 14, delay: 1.9, gap: 3 }),
-                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'Dr. Vishnu & Dr. Lakshmi' }),
+                  (0, n.jsx)(X, { size: 7, delay: 2.2, children: 'Narsi & Sushma' }),
                   (0, n.jsx)(B, {
                     size: 2.6,
                     track: 0.46,
                     color: x,
                     delay: 3,
                     style: { marginTop: w(1.2) },
-                    children: '05 · 12 · 2027',
+                    children: '30 · 12 · 2026',
                   }),
                 ],
               }),
