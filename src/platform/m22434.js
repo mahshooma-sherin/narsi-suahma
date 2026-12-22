@@ -24,14 +24,14 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
     floral: `${h}/floral.webp`,
     backwater: `${h}/backwater.webp`,
   },
-  f = '2026-12-30T19:45:00+05:30',
+  f = '2026-12-30T19:25:00+05:30',
   m = Date.parse(f),
   g = {
     title: 'Wedding — Gangavarapu Sushma & Nomula SaiVardhan Reddy',
     start: new Date(f),
     end: new Date('2026-12-30T23:00:00+05:30'),
     location: 'Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055',
-    details: 'The wedding of Gangavarapu Sushma & Nomula SaiVardhan Reddy on Wednesday, 30 December 2026 at 7:45 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
+    details: 'The wedding of Gangavarapu Sushma & Nomula SaiVardhan Reddy on Wednesday, 30 December 2026 at 7:25 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
     uid: `${d}-main@velora-invitations.vercel.app`,
   },
   u = '#4a3a2e',
@@ -1228,7 +1228,7 @@ function as({ onReveal: a }) {
     role: 'button',
     tabIndex: 0,
     'aria-label': o
-      ? 'Wednesday, 30 December 2026 at 7:45 PM'
+      ? 'Wednesday, 30 December 2026 at 7:25 PM'
       : 'Scratch the gold to reveal the date — or press Enter',
     onKeyDown: (a) => {
       o || ('Enter' !== a.key && ' ' !== a.key) || (a.preventDefault(), m())
@@ -1263,7 +1263,7 @@ function as({ onReveal: a }) {
               color: u,
               margin: `${w(0.4)} 0 0`,
             },
-            children: '7:45 PM',
+            children: '7:25 PM',
           }),
         ],
       }),
