@@ -17,6 +17,8 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
   p = {
     envelope: `${h}/envelope.webp`,
     reveal: `${h}/reveal.webp`,
+    moment1: `${h}/moment1.jpg`,
+    moment2: `${h}/moment2.jpg`,
     qrVenue: `${h}/qr-venue.png`,
     formal: `${h}/formal.jpg`,
     steps: `${h}/steps.jpg`,
@@ -24,14 +26,14 @@ let d = '135f969c-2fe5-4cda-b5da-3705554f4082',
     floral: `${h}/floral.webp`,
     backwater: `${h}/backwater.webp`,
   },
-  f = '2026-12-30T19:30:00+05:30',
+  f = '2026-12-30T19:45:00+05:30',
   m = Date.parse(f),
   g = {
     title: 'Wedding — Gangavarapu Sushma & Nomula SaiVardhan Reddy',
     start: new Date(f),
     end: new Date('2026-12-30T23:00:00+05:30'),
     location: 'Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055',
-    details: 'The wedding of Gangavarapu Sushma & Nomula SaiVardhan Reddy on Wednesday, 30 December 2026 at 7:30 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
+    details: 'The wedding of Gangavarapu Sushma & Nomula SaiVardhan Reddy on Wednesday, 30 December 2026 at 7:45 PM at Sathya Gouri Convention, Gajularamaram, Hyderabad, Telangana 500055.',
     uid: `${d}-main@velora-invitations.vercel.app`,
   },
   u = '#4a3a2e',
@@ -1228,7 +1230,7 @@ function as({ onReveal: a }) {
     role: 'button',
     tabIndex: 0,
     'aria-label': o
-      ? 'Wednesday, 30 December 2026 at 7:30 PM'
+      ? 'Wednesday, 30 December 2026 at 7:45 PM'
       : 'Scratch the gold to reveal the date — or press Enter',
     onKeyDown: (a) => {
       o || ('Enter' !== a.key && ' ' !== a.key) || (a.preventDefault(), m())
@@ -1263,7 +1265,7 @@ function as({ onReveal: a }) {
               color: u,
               margin: `${w(0.4)} 0 0`,
             },
-            children: '7:30 PM',
+            children: '7:45 PM',
           }),
         ],
       }),
@@ -2071,6 +2073,24 @@ export default function () {
                           children: 'Scratch the gold to reveal our day',
                         }),
                   }),
+                ],
+              }),
+            }),
+            (0, n.jsx)(q, {
+              id: 'aa-moments',
+              art: p.floral,
+              flip: 'y',
+              label: 'Our moments',
+              children: (0, n.jsxs)(J, {
+                top: 13,
+                bottom: 12,
+                wash: !0,
+                children: [
+                  (0, n.jsx)(B, { size: 3, track: 0.5, color: x, delay: 0.1, children: 'Our Moments' }),
+                  (0, n.jsx)(G, { w: 14, delay: 0.4, gap: 2.2 }),
+                  (0, n.jsx)(PF, { src: p.moment1, alt: 'Sushma and SaiVardhan smiling together under a floral arch', kind: 'arch', w: 40, ratio: 1.5, rot: -2, delay: 0.7, pos: '50% 25%', style: { alignSelf: 'flex-start', marginLeft: w(6) } }),
+                  (0, n.jsx)(PF, { src: p.moment2, alt: 'Sushma and SaiVardhan wearing garlands and smiling at each other', kind: 'round', w: 42, ratio: 0.82, rot: 2.4, delay: 1.5, pos: '50% 20%', style: { alignSelf: 'flex-end', marginRight: w(5), marginTop: w(-9) } }),
+                  (0, n.jsx)(X, { size: 8, delay: 2.4, style: { marginTop: w(3) }, children: 'Made for each other' }),
                 ],
               }),
             }),
